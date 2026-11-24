@@ -138,7 +138,7 @@ The platform will follow a simple process:
 
 * Rate the service: The student reviews the cleaner based on the quality of work.
 
-10\. Security and Trust Measures
+10. Security and Trust Measures
 
 CleanCampus will prioritize the safety of both students and cleaners.
 
@@ -192,7 +192,7 @@ Benefits to the campus community:
 
 * Supports a healthier living environment.
 
-12\. Future Improvements and Expansion
+12. Future Improvements and Expansion
 
 In the future, CleanCampus can introduce additional features to improve the platform.
 
