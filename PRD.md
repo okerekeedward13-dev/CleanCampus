@@ -27,10 +27,7 @@ CleanCampus is a backend-driven booking platform that connects students with vet
 
  this is meant to help all students so they can have a clean enivorment and help to get easier cleaning services .
 
-Here is the correct numbering to continue from your original PRD, without changing your existing sections.
-
-
-4. Project Objectives
+ 4. Project Objectives
 
 The main objective of CleanCampus is to provide students with a reliable and convenient platform for accessing cleaning services.
 
@@ -213,4 +210,5 @@ In the future, CleanCampus can introduce additional features to improve the plat
 * Multiple payment options.
 * THANK YOU
 * 
+
 
