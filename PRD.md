@@ -211,4 +211,6 @@ In the future, CleanCampus can introduce additional features to improve the plat
 * Partnerships with university management and student accommodation providers.
 
 * Multiple payment options.
+* THANK YOU
+* 
 
