@@ -1,4 +1,4 @@
-# PRD: CleanCampus, On-Demand Cleaning Service Platform for Students
+PRD: CleanCampus, On-Demand Cleaning Service Platform for Students
 
  Course: Cos 209
  Team: team orange/ clean campus 
