@@ -1,0 +1,1 @@
+Hello my name is Fortune. I am learning Git and GitHub.
